@@ -9,6 +9,7 @@ Feature: Management benefits for the store administration
   Background:
     Given the ElectroLink landing page is available
 
+  @smoke
   Scenario: Manager visitor reads the management benefits
     When the visitor opens the "manager benefits" section of the landing page
     Then the page explains the energy savings

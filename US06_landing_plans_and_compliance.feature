@@ -9,6 +9,7 @@ Feature: Subscription plans and regulatory compliance evidence
   Background:
     Given the ElectroLink landing page is available
 
+  @smoke
   Scenario: Manager visitor reads the subscription plans
     When the visitor opens the "plans" section of the landing page
     Then the page shows one subscription plan per store

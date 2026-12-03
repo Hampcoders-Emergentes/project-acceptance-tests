@@ -9,6 +9,7 @@ Feature: Understanding the connected ecosystem
   Background:
     Given the ElectroLink landing page is available
 
+  @smoke
   Scenario: Visitor understands the connected ecosystem
     When the visitor opens the "how it works" section of the landing page
     Then the page explains the measurement cycle

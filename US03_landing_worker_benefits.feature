@@ -9,6 +9,7 @@ Feature: Operational safety benefits for store workers
   Background:
     Given the ElectroLink landing page is available
 
+  @smoke
   Scenario: Worker visitor reads the operational safety benefits
     When the visitor opens the "worker benefits" section of the landing page
     Then the page explains the early warning capability
