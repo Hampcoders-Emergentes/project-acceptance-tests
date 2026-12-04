@@ -14,6 +14,7 @@ Feature: Demonstration request and commercial contact
     Then the page confirms the request
     And the page exposes a link to the web application
 
+  @smoke
   Scenario: Visitor submits invalid contact data
     When the visitor submits the demonstration request with invalid contact data
     Then the page shows validation errors for the invalid fields

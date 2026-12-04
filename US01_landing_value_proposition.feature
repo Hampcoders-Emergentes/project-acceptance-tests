@@ -9,6 +9,7 @@ Feature: Landing value proposition and access to the web application
   Background:
     Given the ElectroLink landing page is available
 
+  @smoke
   Scenario: Visitor understands the value proposition
     When the visitor opens the "main" section of the landing page
     Then the page describes continuous electrical monitoring

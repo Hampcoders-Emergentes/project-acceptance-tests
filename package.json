@@ -1,0 +1,11 @@
+{
+  "name": "electrolink-acceptance-tests",
+  "private": true,
+  "scripts": {
+    "test:landing:smoke": "cucumber-js \"US*.feature\" --tags @smoke --require steps/landing.cjs"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "13.3.0",
+    "playwright-core": "1.65.2"
+  }
+}

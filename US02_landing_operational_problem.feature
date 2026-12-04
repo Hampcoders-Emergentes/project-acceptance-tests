@@ -9,6 +9,7 @@ Feature: Understanding the operational problem of the sector
   Background:
     Given the ElectroLink landing page is available
 
+  @smoke
   Scenario: Visitor understands the operational problem
     When the visitor opens the "problem" section of the landing page
     Then the page shows electrical risk figures
